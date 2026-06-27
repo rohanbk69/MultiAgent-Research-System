@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+streamlit
+langchain-ollama
+langchain-groq
+beautifulsoup4
+requests
+lxml
+tavily-python
+orjson
+pydantic
+html5lib
+tenacity
+rich
+tiktoken
+aiohttp
